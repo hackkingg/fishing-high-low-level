@@ -1,0 +1,63 @@
+body{
+    text-align: center;
+}
+.container{
+    margin: 200px 0 0 0;
+}
+.bir{
+    width: 250px;
+    height: 30px;
+    padding: 5px 0 5px 18px ;
+    margin: 0 0 0 0 ;
+    border: 1.5px  groove rgb(227, 226, 226);
+    border-radius: 5px;
+}
+.ikki{
+    width: 250px;
+    height: 30px;
+    padding: 5px 0 5px 18px ; 
+    margin: 12px 0 15px 0  ;
+    border: 1.5px  groove rgb(227, 226, 226);
+    border-radius: 5px;
+}
+.nickname{
+    font-size: 45px;
+    margin: 0 0 45px 0;
+   font-family: cursive;
+
+}
+button{
+    height: 45px;
+    width: 270px;
+    border: 1px groove rgb(227, 226, 226);
+    background-color: rgb(4, 174, 248);
+    color: aliceblue;
+    font-weight: bold;
+    border-radius: 5px;
+    
+}
+p{
+    margin: 10px 0 0 0;
+    font-size: 13px;
+}
+.or{
+    font-size: 15px;
+    margin: 20px 0 0 0;
+}
+img{
+    border-radius: 2px;
+    margin: 0 3px 0 0 ;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
